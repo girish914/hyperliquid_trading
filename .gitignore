@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+hyperliquid_v2/__pycache__/
+hyperliquid_v2/output/
+hyperliquid_v2/paper_output/
+hyperliquid_v2/event_output/
+hyperliquid_v2/tmp_event_smoke_candles.csv

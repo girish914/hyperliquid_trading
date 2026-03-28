@@ -1,0 +1,23 @@
+{
+  "network": "mainnet",
+  "lookback_candles": 4500,
+  "out_dir": "hyperliquid_v2/output",
+  "strategy": {
+    "coin": "BTC",
+    "interval": "1h",
+    "feature_lags": [1, 2, 3, 6, 12],
+    "min_signal_abs": 0.0002,
+    "long_short": true,
+    "flat_when_neutral": true
+  },
+  "fees": {
+    "taker_bps": 4.5,
+    "slippage_bps": 1.0,
+    "funding_penalty_bps_per_hour": 0.0
+  },
+  "walk_forward": {
+    "train_candles": 1500,
+    "test_candles": 250,
+    "step_candles": 250
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "mode": "replay",
+  "out_dir": "hyperliquid_v2/event_output",
+  "session_name": "eth_4h_stream_replay",
+  "data": {
+    "network": "mainnet",
+    "coin": "ETH",
+    "interval": "4h",
+    "candle_path": "hyperliquid_v2/output/sweep_20260325T172232Z/cases/130_ETH_4h_lags-1-3-6-12-24_thr-0p0003_shortonly_flat_trend-align_24_96_novz_novolfloor_novolcap/candles.csv"
+  },
+  "strategy": {
+    "coin": "ETH",
+    "interval": "4h",
+    "feature_lags": [1, 3, 6, 12, 24],
+    "min_signal_abs": 0.0003,
+    "long_short": false,
+    "trade_side": "short_only",
+    "flat_when_neutral": true,
+    "trend_filter_mode": "align_24_96"
+  },
+  "fees": {
+    "taker_bps": 4.5,
+    "slippage_bps": 1.0,
+    "funding_penalty_bps_per_hour": 0.0
+  },
+  "model": {
+    "kind": "linear"
+  },
+  "online": {
+    "min_train_candles": 400,
+    "train_candles": 1500,
+    "retrain_every_candles": 12
+  }
+}
+

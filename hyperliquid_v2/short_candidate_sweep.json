@@ -1,0 +1,29 @@
+﻿{
+  "network": "mainnet",
+  "lookback_candles": 4500,
+  "out_dir": "hyperliquid_v2/output",
+  "coins": ["BTC", "ETH", "SOL"],
+  "intervals": ["1h", "4h"],
+  "feature_lag_sets": [
+    [1, 2, 3, 6, 12],
+    [1, 3, 6, 12, 24]
+  ],
+  "min_signal_abs_values": [0.0003, 0.0005, 0.0008],
+  "trade_side_values": ["short_only"],
+  "flat_when_neutral_values": [true],
+  "trend_filter_modes": ["align_24", "align_24_96"],
+  "min_volume_zscore_24_values": [null, 0.0, 0.5],
+  "min_realized_vol_24_values": [null],
+  "max_realized_vol_24_values": [null],
+  "fees": {
+    "taker_bps": 4.5,
+    "slippage_bps": 1.0,
+    "funding_penalty_bps_per_hour": 0.0
+  },
+  "walk_forward": {
+    "train_candles": 1500,
+    "test_candles": 250,
+    "step_candles": 250
+  },
+  "top_n_markdown": 20
+}

@@ -1,0 +1,46 @@
+{
+  "network": "mainnet",
+  "lookback_candles": 4500,
+  "out_dir": "hyperliquid_v2/output",
+  "fees": {
+    "taker_bps": 4.5,
+    "slippage_bps": 1.0,
+    "funding_penalty_bps_per_hour": 0.0
+  },
+  "walk_forward": {
+    "train_candles": 1500,
+    "test_candles": 250,
+    "step_candles": 250
+  },
+  "model": {
+    "kind": "hist_gb",
+    "max_iter": 300,
+    "random_state": 42,
+    "early_stopping": true,
+    "validation_fraction": 0.1,
+    "n_iter_no_change": 20,
+    "hist_gb_learning_rate": 0.03,
+    "hist_gb_max_depth": 4,
+    "hist_gb_max_leaf_nodes": 31,
+    "hist_gb_min_samples_leaf": 20
+  },
+  "strategy": {
+    "coin": "BTC",
+    "interval": "1h",
+    "feature_lags": [
+      1,
+      2,
+      3,
+      6,
+      12
+    ],
+    "min_signal_abs": 0.00015,
+    "min_signal_abs_long": 0.0001,
+    "min_signal_abs_short": 0.0003,
+    "trade_side": "both",
+    "flat_when_neutral": false,
+    "trend_filter_mode": "none",
+    "stop_loss_pct": 0.032,
+    "max_hold_bars": 24
+  }
+}
